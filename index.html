@@ -141,12 +141,24 @@
     }
 
     .education-list,
-    .details-list {
+    .details-list,
+    .strengths-list {
       display: grid;
       gap: 8px;
       margin: 0;
       padding: 0;
       list-style: none;
+    }
+
+    .strengths-list {
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    }
+
+    .strengths-list li {
+      padding: 10px 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 650;
     }
 
     footer {
@@ -182,8 +194,21 @@
       <span class="tagline">Visualization and XR/VR | Digital engineering | Engineering leadership</span>
       <h1>Don Shingler</h1>
       <p class="contact">Seattle, Washington | <a href="mailto:Don.Shingler@gmail.com">Don.Shingler@gmail.com</a> | <a href="https://www.linkedin.com/in/donshingler/">LinkedIn</a></p>
-      <p class="summary">Engineering manager focused on visualization and XR/VR technology, with broad experience in digital engineering, engineering operations, workforce planning, enterprise tools, process improvement, and practical technical problem-solving.</p>
+      <p class="summary">Engineering manager leading visualization and XR/VR technology work, with deep experience in digital engineering, enterprise tools, engineering operations, workforce planning, and process improvement.</p>
     </header>
+
+    <section aria-labelledby="strengths">
+      <h2 id="strengths">Core Strengths</h2>
+      <ul class="strengths-list">
+        <li>Visualization and XR/VR technology</li>
+        <li>Digital engineering</li>
+        <li>Engineering operations</li>
+        <li>Enterprise engineering tools</li>
+        <li>Workforce planning</li>
+        <li>Process improvement</li>
+        <li>Technical leadership</li>
+      </ul>
+    </section>
 
     <section aria-labelledby="experience">
       <h2 id="experience">Experience</h2>
@@ -192,7 +217,7 @@
       <article class="role">
         <div class="role-title">
           <h3>Engineering Manager, Visualization and XR/VR Technology</h3>
-          <span class="dates">Current</span>
+          <span class="dates">2025 - Present</span>
         </div>
         <ul>
           <li>Lead visualization and XR/VR technology work supporting engineering communication, understanding, and decision-making.</li>
@@ -307,7 +332,7 @@
       <h2 id="details">Volunteer and Additional Details</h2>
       <ul class="details-list">
         <li>National Ski Patrol - Backcountry ski patroller at Mount Rainier.</li>
-        <li>Appeared on National Geographic and Discovery Channel programs as a shark diver.</li>
+        <li>Appeared as a shark diver on National Geographic and Discovery Channel programs.</li>
         <li>Volunteer diver for the Seattle Aquarium, 1996-2008.</li>
         <li>Guinness World Record holder for largest pumpkin carved underwater.</li>
       </ul>
