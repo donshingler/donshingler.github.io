@@ -40,7 +40,9 @@
 
     header {
       display: grid;
-      gap: 10px;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: start;
       padding-bottom: 28px;
       border-bottom: 2px solid var(--accent);
     }
@@ -91,6 +93,29 @@
     .summary {
       margin-bottom: 0;
       font-size: 1.08rem;
+    }
+
+    .hero-copy {
+      display: grid;
+      gap: 10px;
+    }
+
+    .resume-qr {
+      display: grid;
+      justify-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    .resume-qr img {
+      width: 112px;
+      height: 112px;
+      padding: 8px;
+      background: #ffffff;
+      border: 1px solid var(--line);
     }
 
     .role {
@@ -186,15 +211,32 @@
         color: inherit;
       }
     }
+
+    @media (max-width: 640px) {
+      header {
+        grid-template-columns: 1fr;
+      }
+
+      .resume-qr {
+        justify-items: start;
+        text-align: left;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <span class="tagline">Visualization and XR/VR | Digital engineering | Engineering leadership</span>
-      <h1>Don Shingler</h1>
-      <p class="contact">Seattle, Washington | <a href="mailto:Don.Shingler@gmail.com">Don.Shingler@gmail.com</a> | <a href="https://www.linkedin.com/in/donshingler/">LinkedIn</a></p>
-      <p class="summary">Engineering manager leading visualization and XR/VR technology work, with deep experience in digital engineering, enterprise tools, engineering operations, workforce planning, and process improvement.</p>
+      <div class="hero-copy">
+        <span class="tagline">Visualization and XR/VR | Digital engineering | Engineering leadership</span>
+        <h1>Don Shingler</h1>
+        <p class="contact">Seattle, Washington | <a href="mailto:Don.Shingler@gmail.com">Don.Shingler@gmail.com</a> | <a href="https://www.linkedin.com/in/donshingler/">LinkedIn</a></p>
+        <p class="summary">Engineering manager leading visualization and XR/VR technology work, with deep experience in digital engineering, enterprise tools, engineering operations, workforce planning, and process improvement.</p>
+      </div>
+      <a class="resume-qr" href="https://donshingler.github.io" aria-label="Open Don Shingler resume website">
+        <img src="assets/resume-qr.svg" alt="QR code for Don Shingler resume">
+        <span>Scan resume</span>
+      </a>
     </header>
 
     <section aria-labelledby="strengths">
